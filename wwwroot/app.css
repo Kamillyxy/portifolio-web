@@ -1,0 +1,256 @@
+html, body {
+    /*#EED9C4*/
+    background: #FFFAFA;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.pagina-inicial {
+    background: #FFFAFA;
+    color: #1e293b;
+    min-height: 100vh;
+    padding: 2rem 1.5rem 4rem;
+}
+
+.secao-banner,
+.secao-destaques {
+    margin: 0 auto;
+    max-width: 1100px;
+}
+
+.secao-banner {
+    padding: 1.5rem 0 2rem;
+}
+
+.banner-principal {
+    background: linear-gradient(135deg, #996A71, #330F14);
+    border-radius: 20px;
+    color: #D3AF37;
+    padding: 2rem;
+    text-align: center;
+}
+
+.subtitulo-banner,
+.numero-destaque {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #D3AF37;
+}
+
+.subtitulo-banner {
+    color: #D3AF37;
+    margin: 0 0 0.75rem;
+}
+
+.titulo-banner {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 0;
+    color: #D3AF37;
+}
+
+.texto-banner {
+    line-height: 1.6;
+    margin: 1rem auto 0;
+    max-width: 38rem;
+    color: #D3AF37;
+}
+
+.secao-destaques {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.cartao-destaque {
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    padding: 1.5rem;
+    color: #D3AF37;
+}
+
+.cartao-claro {
+    background: #996A71;
+    color: #D3AF37;
+}
+
+.cartao-escuro {
+    background: #66323A;
+    color: #D3AF37;
+}
+
+.cartao-destaque-contato {
+    background: #330F14;
+    color: #D3AF37;
+}
+
+.numero-destaque {
+    color: #D3AF37;
+    display: inline-block;
+    margin-bottom: 1.25rem;
+}
+
+.cartao-destaque h2 {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.7rem;
+    margin: 0 0 0.75rem;
+}
+
+.cartao-destaque p {
+    line-height: 1.65;
+    margin: 0 0 1.25rem;
+}
+
+.cartao-destaque a {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+    .cartao-destaque a:hover,
+    .cartao-destaque a:focus {
+        text-decoration: underline;
+    }
+
+@media (max-width: 900px) {
+    .secao-destaques {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .pagina-inicial {
+        padding: 1rem 1rem 3rem;
+    }
+
+    .banner-principal,
+    .cartao-destaque {
+        border-radius: 14px;
+    }
+
+    .banner-principal {
+        padding: 1.5rem;
+    }
+}
+
+/*Historia*/
+
+.minha-historia {
+    background: #FFFAFA;
+    color: #1e293b;
+    min-height: 100vh;
+    padding: 2rem 1.5rem 4rem;
+}
+
+.secao-bannerr,
+.secao-destaques {
+    margin: 0 auto;
+    max-width: 1100px;
+}
+
+.secao-bannerr {
+    padding: 1.9rem 0 2rem;
+}
+
+.banner-principall {
+    background: linear-gradient(135deg, #996A71, #330F14);
+    border-radius: 20px;
+    color: #D3AF37;
+    padding: 2rem;
+    text-align: center;
+}
+
+.subtitulo-bannerr,
+.numero-destaque {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #D3AF37;
+}
+
+.subtitulo-bannerr {
+    color: #D3AF37;
+    margin: 0 0 0.75rem;
+}
+
+.titulo-bannerr {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 0;
+    color: #D3AF37;
+}
+
+.texto-bannerr {
+    line-height: 2.0;
+    margin: 1rem auto 0;
+    max-width: 38rem;
+    color: #D3AF37;
+    text-align: justify;
+}
+
+
+/*Curriculo*/
+.cartao-padrao {
+    background: #FFFAFA;
+    color: #1e293b;
+    min-height: 30vh;
+    width: 90vh;
+    padding: 2rem 1.5rem 4rem;
+    text-align: center;
+    margin: 0 auto;
+    border: 1px solid #dbe4f0;
+    border-radius: 16px;
+}
+
+.cartao-dados {
+    background: #996A71;
+    color: #D3AF37;
+    text-align: justify;
+}
+
+.cartao-objetivos {
+    background: #996A71;
+    color: #D3AF37;
+    text-align: justify;
+}
+
+.cartao-resumoProfissional {
+    background: #66323A;
+    color: #D3AF37;
+    text-align: justify;
+}
+
+.cartao-objetivos {
+    background: #330F14;
+    color: #D3AF37;
+    text-align: justify;
+}
+
+/*Contatos*/
+.cartao-contatos {
+    background: #FFFAFA;
+    color: #1e293b;
+    min-height: 30vh;
+    width: 90vh;
+    padding: 2rem 1.5rem 4rem;
+    border: 1px solid #dbe4f0;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.cartao-dadosC {
+    margin: 0 auto;
+    background: #996A71;
+    color: #D3AF37;
+    text-align: justify;
+}
